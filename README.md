@@ -89,6 +89,12 @@ Always read the live catalog instead of hardcoding:
 curl -s https://i2v.ai/api/v1/generation-models | jq '.data[] | {id, prices}'
 ```
 
+## Using it from other tools
+
+See [`docs/openai-compatible-clients.md`](docs/openai-compatible-clients.md) for base-URL setup
+in OpenWebUI, LobeChat, Cherry Studio, n8n, LangChain and API gateways — and for what is **not**
+compatible (video is an async job API, not the OpenAI shape).
+
 ## Notes that save debugging time
 
 - **Video is async.** `createTask` returns a task id; the video is not ready for a minute or two.
