@@ -5,6 +5,8 @@ OpenAI-compatible for images, async job API for video.
 
 Prices below were checked against `GET https://i2v.ai/api/v1/generation-models` on 2026-12-15.
 
+> Telegram bot with live prices: [@i2v_rates_bot](https://t.me/i2v_rates_bot) — send your daily volume, get a quote in one message.
+
 ## Quick start
 
 1. Register: https://i2v.ai/auth/register
