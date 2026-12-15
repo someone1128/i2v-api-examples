@@ -3,7 +3,7 @@
 Runnable examples for the [i2v.ai](https://i2v.ai) image and video generation API.
 OpenAI-compatible for images, async job API for video.
 
-Prices below were checked against `GET https://i2v.ai/api/v1/generation-models` on 2025-12-15.
+Prices below were checked against `GET https://i2v.ai/api/v1/generation-models` on 2026-12-15.
 
 ## Quick start
 
